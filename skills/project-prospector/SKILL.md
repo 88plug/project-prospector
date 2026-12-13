@@ -1,20 +1,9 @@
 ---
 name: project-prospector
 description: >-
-  Discover, catalog, and rank everything a person has built or sketched on a
-  machine by fanning out parallel read-only investigation agents over the
-  filesystem, then synthesizing a tiered ranking by idea-novelty and leverage.
-  The defining signal is a whole-machine survey of the user's OWN work — every
-  project, repo, half-built thing, abandoned experiment, or loose idea (notes,
-  downloads, transcripts included), usually wanting a ranking or verdict: most
-  original, strongest, worth finishing. Trigger on asks like "what have I built
-  on this laptop", "take stock of my half-finished repos", "rank my projects by
-  which ideas are most original", or "fan out agents and catalog my side
-  projects" — even without the words "agents" or "skill". Supports a time window
-  and scope exclusions (e.g. "except my job's repo"). Strictly read-only. Do NOT
-  use it for work inside a single repo (its files, PRs, TODOs), bare repo
-  listing, choosing the next feature, or surveying projects that aren't the
-  user's.
+  Survey, inventory and rank the user own projects and repos. Triggers: what have
+  I built, what should I work on, project list, backlog, which repo, prospect,
+  revive, abandoned projects.
 ---
 
 # Project Prospector
